@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f6f7f9; }
+.app, .box { max-width: 960px; margin: 20px auto; padding: 16px; background: #fff; border: 1px solid #ddd; border-radius: 8px; }
+.box { max-width: 360px; }
+.box form { display: flex; flex-direction: column; gap: 8px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+nav { margin: 12px 0; display: flex; gap: 6px; flex-wrap: wrap; }
+nav .active { background: #222; color: #fff; }
+button, input, select { padding: 8px; font-size: 14px; }
+.row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { border: 1px solid #ddd; padding: 6px; text-align: left; font-size: 14px; }
+.error { color: #b00020; }
+.ok { color: #0a7a2f; }
