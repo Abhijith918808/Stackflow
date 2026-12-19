@@ -11,9 +11,9 @@ PostgreSQL (database), JWT authentication (SimpleJWT).
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | [your admin email] | [password] |
-| Manager | [manager email] | [password] |
-| Staff | [staff email] | [password] |
+| Admin | [Silicon@gmail.com] | [Silicon@123] |
+| Manager | [manager@silicon.com] | [Manager@123] |
+| Staff | [manager@silicon.com] | [Staff@123] |
 
 Company: [company name]. There is no seed command, so these accounts were
 created through the app. To see tenant isolation, sign up a second company.
